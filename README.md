@@ -13,7 +13,7 @@ I am a full-stack engineer focused on React and TypeScript. I'm currently workin
 - 2015: [csscomb/core · Let define syntax for extensions](https://github.com/csscomb/core/pull/7)
 - 2013: [ohmyzsh/ohmyzsh · Added function to show current Node.js version and new Bureau theme](https://github.com/ohmyzsh/ohmyzsh/pull/2236)
 
-[isqua.ru](https://isqua.ru/projects/) • `isqua[at]isqua.ru` • 🏄🏾 🚙 ⛵️ 💻
+[alexships.com](https://alexships.com/projects/) • `isqua[at]isqua.ru` • 🏄🏾 🚙 ⛵️ 💻
 
 <!--
 **isqua/isqua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
